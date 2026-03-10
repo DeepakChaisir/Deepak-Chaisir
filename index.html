@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Deepak Chaisir | Thumbnail Designer</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+background:#0f0f13;
+color:white;
+}
+
+/* NAVBAR */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+color:#ff3c00;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:white;
+font-weight:500;
+}
+
+nav a:hover{
+color:#ff3c00;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(120deg,#ff3c00,#ff9500);
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.hero p{
+margin-top:15px;
+font-size:18px;
+}
+
+.hero-buttons{
+margin-top:30px;
+}
+
+.btn{
+padding:14px 30px;
+border:none;
+border-radius:6px;
+margin:10px;
+font-size:16px;
+cursor:pointer;
+}
+
+.btn-dark{
+background:#111;
+color:white;
+}
+
+.btn-instagram{
+background:#E1306C;
+color:white;
+}
+
+/* SECTION */
+
+section{
+max-width:1200px;
+margin:auto;
+padding:80px 20px;
+}
+
+/* ABOUT */
+
+.about{
+text-align:center;
+max-width:800px;
+margin:auto;
+line-height:1.8;
+}
+
+/* SERVICES */
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.card{
+background:#1a1a22;
+padding:30px;
+border-radius:12px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+/* PORTFOLIO */
+
+.portfolio{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.thumb{
+overflow:hidden;
+border-radius:10px;
+}
+
+.thumb img{
+width:100%;
+transition:0.4s;
+}
+
+.logo img{
+width:10px;
+height:10px;
+transition:0.4s;
+}
+
+.thumb:hover img{
+transform:scale(1.08);
+}
+
+/* PRICING */
+
+.price-card{
+background:#1a1a22;
+padding:40px;
+border-radius:12px;
+text-align:center;
+max-width:400px;
+margin:auto;
+}
+
+.price{
+font-size:40px;
+color:#ff3c00;
+margin:15px 0;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+}
+
+.social-btns{
+margin-top:25px;
+}
+
+.social-btns a{
+display:inline-block;
+padding:14px 30px;
+margin:10px;
+border-radius:6px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+.whatsapp{
+background:#25D366;
+}
+
+.instagram{
+background:#E1306C;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:25px;
+background:#111;
+margin-top:40px;
+color:#aaa;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:32px;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<div class="icon"><img src="pp.png" width="80px" height="80px">
+  
+</div>
+<div class="logo">Deepak Chaisir</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#price">Price</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<div>
+
+<h1>YouTube Thumbnail Designer</h1>
+
+<p>High-CTR thumbnails that make viewers click your videos</p>
+
+<div class="hero-buttons">
+
+<button class="btn btn-dark" onclick="scrollPortfolio()">View Portfolio</button>
+
+<br>
+<a href="https://www.instagram.com/dominater_deepak_official?igsh=MTdqeHd5Y2F2bnU4Yw==" class="btn btn-instagram">
+Order on Instagram
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="about">
+
+<div class="about">
+
+<h2>About Me</h2>
+
+<p>
+
+<strong>Name:</strong> Deepak Chaisir  
+<br><br>
+
+<strong>Age:</strong> 17  
+<br><br>
+
+I am a professional YouTube Thumbnail Designer with more than <strong>3+ years of experience</strong>.  
+I create high-quality thumbnails designed to increase **click-through rate (CTR)** and help creators grow faster.
+
+My thumbnails are optimized for **gaming, reaction, vlog and viral content and etc...**.
+
+</p>
+
+</div>
+
+</section>
+
+
+<section id="services">
+
+<h2 style="text-align:center">Why Clients Choose Me</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>High CTR Design</h3>
+<p>Designed using YouTube psychology to increase clicks.</p>
+</div>
+
+<div class="card">
+<h3>Fast Delivery</h3>
+<p>Receive your thumbnail within 48 hours.</p>
+</div>
+
+<div class="card">
+<h3>Unlimited Revisions</h3>
+<p>I revise until the client is satisfied.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="portfolio">
+
+<h2 style="text-align:center">Portfolio</h2>
+
+<div class="portfolio">
+<p>This is My first Thumbnail of entire Journey.</p>
+<div class="thumb"><img src="t1.jpeg"></div>
+<div class="thumb"><img src="t2.jpeg"></div>
+<div class="thumb"><img src="t3.jpeg"></div>
+<div class="thumb"><img src="t4.jpeg"></div>
+<div class="thumb"><img src="t5.jpeg"></div>
+<div class="thumb"><img src="t6.jpeg"></div>
+<div class="thumb"><img src="t7.jpeg"></div>
+<div class="thumb"><img src="t8.jpeg"></div>
+<div class="thumb"><img src="t9.jpeg"></div>
+<div class="thumb"><img src="t10.jpeg"></div>
+<div class="thumb"><img src="t11.jpeg"></div>
+<div class="thumb"><img src="t12.jpeg"></div>
+<div class="thumb"><img src="t13.jpeg"></div>
+
+</div>
+
+</section>
+
+
+<section id="price">
+
+<h2 style="text-align:center">Pricing</h2>
+
+<div class="price-card">
+
+<h3>Professional Thumbnail</h3>
+
+<div class="price">₹200</div>
+
+<p>Per Thumbnail</p>
+
+<br>
+
+<a href="https://www.instagram.com/dominater_deepak_official?igsh=MTdqeHd5Y2F2bnU4Yw==" class="social-btns instagram">
+Order Now
+</a>
+
+</div>
+
+</section>
+
+
+<section id="contact" class="contact">
+
+<h2>Book Your Thumbnail</h2>
+
+<p>Message me on Instagram or WhatsApp</p>
+
+<div class="social-btns">
+
+<a href="https://wa.me/919821488291" class="whatsapp">
+WhatsApp Order
+</a>
+
+<a href="https://www.instagram.com/dominater_deepak_official?igsh=MTdqeHd5Y2F2bnU4Yw==" class="instagram">
+Instagram Order
+</a>
+
+</div>
+
+</section>
+<section>
+  <div>
+   <img src="s_m_profile.png" height="300px" width="300px">
+<br>
+<br>
+<br>
+<br>
+<br>
+     <head>
+     <title>Detail:-</title>
+       <p>
+       This is the Profile Picture of my all Social Media Profile.
+         <br>
+       • |Expect WhatsApp.
+       </p>
+     </head>
+  </div>
+</section>
+<footer>
+
+<b>© 2026 <u> Deepak Chaisir </u>. | <i>Thumbnail Designer</i></b>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
